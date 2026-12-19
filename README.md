@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/linken732453239-bot/ishowspeed-the-funniest-one-line-excuse/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/leaderboard)
 [![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/linken732453239-bot/ishowspeed-the-funniest-one-line-excuse/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
 
-The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain
+The umbrella left with the last person who borrowed it. It's
 
 ## Run it
 ```sh
